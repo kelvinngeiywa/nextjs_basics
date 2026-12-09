@@ -8,7 +8,7 @@ export default function AddToCartButton({productName, inStock=true}:AddToCart){
     const [quantity,setQuantity]=useState(1);
 
     const handleAdd=()=>{
-        alert(`Added ${quantity} * ${productName} to your cart!`)
+        alert(`Added ${quantity} x ${productName} to your cart!`)
     };
 
     return (
